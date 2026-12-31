@@ -151,6 +151,7 @@
 \AtEveryBibitem{%
   \ifboolexpr{
     test {\iffieldequalstr{howpublished}{Under Review}}
+    or test {\iffieldequalstr{howpublished}{Draft Available}}
     or test {\iffieldequalstr{howpublished}{In preparation}}
     or test {\iffieldequalstr{howpublished}{R\&R}}
   }
